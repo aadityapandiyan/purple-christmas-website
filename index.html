@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Experience the Magic of Christmas</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;800&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}body{font-family:Poppins,sans-serif;background:#1b0733;color:#f5efff;overflow-x:hidden}
+nav{position:fixed;top:0;width:100%;display:flex;justify-content:space-between;align-items:center;padding:16px 6vw;background:rgba(27,7,51,.75);backdrop-filter:blur(14px);z-index:10}
+.logo{font-family:'Playfair Display',serif;font-size:26px;color:#e9d5ff}.logo span{color:#fbbf24}
+.links a{color:#ddd6fe;text-decoration:none;margin:0 14px;font-size:14px}
+.btn{background:linear-gradient(135deg,#7c3aed,#c026d3);color:#fff;border:0;padding:12px 26px;border-radius:999px;font-weight:600;cursor:pointer;box-shadow:0 8px 30px rgba(168,85,247,.5)}
+.hero{min-height:100vh;background:linear-gradient(rgba(27,7,51,.35),rgba(27,7,51,.88)),url('hero.webp') center/cover;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:120px 20px 60px}
+.hero h1{font-family:'Playfair Display',serif;font-size:clamp(42px,8vw,84px);line-height:1.05;text-shadow:0 4px 40px #000}
+.hero h1 span{color:#fbbf24}.hero p{max-width:620px;margin:20px 0 30px;color:#ede9fe}
+section{padding:80px 6vw}h2{font-family:'Playfair Display',serif;font-size:clamp(30px,5vw,48px);text-align:center;margin-bottom:14px}h2 span{color:#c084fc}
+.sub{text-align:center;color:#c4b5fd;margin-bottom:44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
+.card{background:linear-gradient(160deg,rgba(124,58,237,.28),rgba(59,7,100,.55));border:1px solid rgba(192,132,252,.35);border-radius:22px;padding:30px;text-align:center;backdrop-filter:blur(8px)}
+.card .icon{font-size:44px}.card h3{margin:14px 0 8px}.price{color:#fbbf24;font-weight:600;font-size:20px;margin-top:10px}
+.offer{background:linear-gradient(120deg,#4c1d95,#86198f);border-radius:28px;padding:56px 30px;text-align:center}
+.offer h2{margin-bottom:10px}.stars{color:#fbbf24;letter-spacing:3px}
+footer{background:#12042a;padding:50px 6vw;text-align:center;color:#a78bfa}
+footer input{padding:12px 18px;border-radius:999px;border:1px solid #7c3aed;background:#1b0733;color:#fff;width:min(320px,80vw)}
+#snow{position:fixed;inset:0;pointer-events:none;z-index:5}
+@media(max-width:700px){.links{display:none}nav{padding:12px 16px}.logo{font-size:20px}nav .btn{padding:9px 16px;font-size:13px}.hero{padding:110px 18px 50px;min-height:92svh}.hero h1{font-size:44px}.hero p{font-size:15px}section{padding:56px 18px}.grid{grid-template-columns:1fr}.card{padding:24px}.offer{padding:40px 20px}footer input{margin-bottom:12px}}
+</style></head><body>
+<canvas id="snow"></canvas>
+<nav><div class="logo">Purple<span>Christmas</span> 🎄</div><div class="links"><a href="#">Home</a><a href="#about">About</a><a href="#shop">Shop</a><a href="#services">Services</a><a href="#contact">Contact</a></div><button class="btn">Book Now</button></nav>
+<header class="hero"><h1>Experience the<br><span>Magic of Christmas</span></h1><p>A purple winter wonderland of gifts, decorations and unforgettable holiday moments, crafted with love.</p><button class="btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Order Now 🎁</button></header>
+<section id="about"><h2>About <span>Us</span></h2><p class="sub">We decorate, wrap and celebrate — so your Christmas feels truly magical.</p>
+<div class="grid"><div class="card"><div class="icon">🎄</div><h3>Decorated Trees</h3><p>Purple and gold trees styled for homes and events.</p></div>
+<div class="card"><div class="icon">🎅</div><h3>Santa Visits</h3><p>Surprise Santa visits with gifts for your loved ones.</p></div>
+<div class="card"><div class="icon">✨</div><h3>Festive Lighting</h3><p>Fairy lights and glowing winter setups.</p></div></div></section>
+<section id="services"><h2>Our <span>Services</span></h2><p class="sub">Everything you need for a perfect Christmas.</p>
+<div class="grid"><div class="card"><div class="icon">🎁</div><h3>Gift Wrapping</h3><p>Elegant purple wrapping with ribbons and cards.</p></div>
+<div class="card"><div class="icon">🌲</div><h3>Tree Decorating</h3><p>Complete tree styling at your home or office.</p></div>
+<div class="card"><div class="icon">🎉</div><h3>Holiday Events</h3><p>Parties, photo corners and festive experiences.</p></div></div></section>
+<section id="shop"><h2>Shop Our <span>Christmas Collection</span></h2><p class="sub">Handpicked purple festive favourites.</p>
+<div class="grid">
+<div class="card"><div class="icon">🔮</div><h3>Purple Ornaments</h3><p>Set of 12 glass baubles</p><div class="price">₹499</div></div>
+<div class="card"><div class="icon">🌿</div><h3>Lavender Wreath</h3><p>Door wreath with lights</p><div class="price">₹899</div></div>
+<div class="card"><div class="icon">❄️</div><h3>Snow Globe</h3><p>Musical Santa snow globe</p><div class="price">₹749</div></div>
+<div class="card"><div class="icon">🧦</div><h3>Velvet Stocking</h3><p>Embroidered purple stocking</p><div class="price">₹349</div></div>
+<div class="card"><div class="icon">🕯️</div><h3>Scented Candle</h3><p>Lavender vanilla candle</p><div class="price">₹299</div></div>
+<div class="card"><div class="icon">🎄</div><h3>Mini Tree</h3><p>Table-top decorated tree</p><div class="price">₹1,499</div></div>
+</div></section>
+<section><div class="offer"><h2>Special Holiday Offer</h2><p>Get 30% off the full Christmas collection this week only.</p><br><button class="btn">Get 30% Off</button></div></section>
+<section><h2>What People <span>Say</span></h2><p class="sub">Loved by families everywhere.</p>
+<div class="grid"><div class="card"><div class="stars">★★★★★</div><p>“The purple theme looked like a dream. Best Christmas setup ever!”</p><h3>Priya</h3></div>
+<div class="card"><div class="stars">★★★★★</div><p>“Santa visit made my kids so happy. Highly recommended.”</p><h3>Rahul</h3></div>
+<div class="card"><div class="stars">★★★★★</div><p>“Beautiful gifts, fast delivery, premium quality.”</p><h3>Ananya</h3></div></div></section>
+<footer id="contact"><h2>Purple<span>Christmas</span></h2><p>Join our newsletter for festive offers.</p><br><input placeholder="Your email"> <button class="btn">Subscribe</button><p style="margin-top:26px">© 2026 PurpleChristmas • Made with 💜</p></footer>
+<script>
+const c=document.getElementById('snow'),x=c.getContext('2d');let W,H,flakes=[];
+function rs(){W=c.width=innerWidth;H=c.height=innerHeight}rs();addEventListener('resize',rs);
+for(let i=0;i<160;i++)flakes.push({x:Math.random()*innerWidth,y:Math.random()*innerHeight,r:Math.random()*3+1,s:Math.random()*1.2+.4,o:Math.random()*.7+.3});
+(function draw(){x.clearRect(0,0,W,H);flakes.forEach(f=>{x.beginPath();x.arc(f.x,f.y,f.r,0,7);x.fillStyle=`rgba(255,255,255,${f.o})`;x.fill();f.y+=f.s;f.x+=Math.sin(f.y*.01)*.4;if(f.y>H){f.y=-5;f.x=Math.random()*W}});requestAnimationFrame(draw)})();
+</script></body></html>
